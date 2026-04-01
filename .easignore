@@ -1,0 +1,25 @@
+# Build artifacts and caches
+node_modules
+.expo
+dist
+web-build
+.cache
+
+# IDE / editor
+.cursor
+.vscode
+*.code-workspace
+*.sock
+*.socket
+
+# macOS / local junk
+.DS_Store
+*.log
+
+# Native generated folders (managed workflow)
+android
+ios
+
+# Local docs / notes not needed for binary builds
+EAS_BUILD_ERRORS.md
+PDF_IMPLEMENTATION_GUIDE.md
